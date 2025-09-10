@@ -1,0 +1,2 @@
+C:/Users/dhana/AndroidStudioProjects/InstituteApp/android/app/.cxx/Debug/6uk726c2/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/dhana/AndroidStudioProjects/InstituteApp/android/app/.cxx/Debug/6uk726c2/x86_64/CMakeFiles/rebuild_cache.dir
